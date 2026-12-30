@@ -25,7 +25,7 @@ El trabajo se orienta a comprender cómo funcionan los sistemas, identificar deb
 
 - **CompTIA Security+** — 2003.
 - **Offensive Security Certified Professional (OSCP)** — 2007.
-- **Certified Information Systems Security Professional (CISSP)** — 2009.
+- **Certified Information Systems Security Professional (CISSP)** — 2016.
 
 ## Proyectos
 
