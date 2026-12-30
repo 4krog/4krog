@@ -1,45 +1,51 @@
+# 4KROG | Cybersecurity Portfolio
 
-# 4krog | Cybersecurity Portfolio
+**Investigación técnica · Seguridad ofensiva · Criptografía · Desarrollo de herramientas**
 
-Exploring cybersecurity through practical security research, hands-on experimentation, and technical documentation.
+4KROG es una identidad técnica independiente centrada en el análisis de seguridad, la investigación práctica de vulnerabilidades y la construcción de laboratorios reproducibles.
 
-Focused on understanding how vulnerabilities work, analyzing security weaknesses, and developing practical skills through Web Security labs, Capture The Flag (CTF) challenges, and controlled testing environments.
+El trabajo se orienta a comprender cómo funcionan los sistemas, identificar debilidades en sus mecanismos de seguridad y documentar sus consecuencias técnicas mediante pruebas controladas, herramientas propias y escenarios prácticos.
 
-The goal is to turn technical discoveries into clear, structured, and reproducible writeups that contribute to cybersecurity knowledge and education.
+## Áreas técnicas
 
-## Areas of Interest
+- **Web Application Security:** análisis de aplicaciones web, autenticación, sesiones, superficies de ataque y fallos de configuración.
+- **Vulnerability Research:** investigación de debilidades, validación técnica de hallazgos y demostración controlada de impacto.
+- **Offensive Security:** evaluación de seguridad y técnicas de análisis en sistemas propios o entornos con autorización.
+- **Cryptography & PKI:** certificados digitales, infraestructura de clave pública, TLS, criptografía de curva elíptica y validación de cadenas de confianza.
+- **Security Tool Development:** diseño y desarrollo de utilidades para automatizar análisis y facilitar la investigación técnica.
+- **CTF & Security Labs:** creación de laboratorios aislados, escenarios realistas y ejercicios reproducibles.
 
-- **Web Security:** Web application security, vulnerability analysis, and security assessment.
-- **CTF Challenges:** Practical cybersecurity challenges, problem-solving, and technical writeups.
-- **Ethical Hacking:** Offensive security techniques and testing within authorized environments.
-- **Security Labs:** Docker-based environments, vulnerable applications, and hands-on experimentation.
-- **Security Research:** Vulnerability analysis, attack surface exploration, and security mechanisms.
-- **Security Education:** Technical documentation, visual explanations, and knowledge sharing.
+## Proyectos
+
+### ECC Analyzer
+
+Herramienta independiente orientada al análisis de certificados y parámetros de criptografía de curva elíptica. El proyecto explora la inspección técnica de certificados y la validación de posibles debilidades mediante candidatos y pruebas controladas.
+
+Repositorio: [4krog/ecc-analyzer](https://github.com/4krog/ecc-analyzer)
+
+### 4KROG CTF
+
+Proyecto de laboratorios prácticos de ciberseguridad. Incluye escenarios descargables, aplicaciones de laboratorio, documentación técnica y writeups centrados en el proceso de investigación y la demostración del impacto.
+
+Repositorio: [4krog/4krog-ctf](https://github.com/4krog/4krog-ctf)  
+Web: [4KROG](https://4krog.github.io/4krog-ctf/)
+
+## Método de trabajo
+
+1. **Reconocimiento:** comprender la arquitectura, los componentes y la superficie de ataque.
+2. **Análisis:** estudiar los mecanismos de seguridad y localizar posibles debilidades.
+3. **Validación:** reproducir el comportamiento en un entorno controlado.
+4. **Demostración:** documentar el impacto con evidencias técnicas proporcionadas.
+5. **Documentación:** publicar explicaciones claras, estructuradas y reproducibles.
+
+## Enfoque
+
+La prioridad no es limitarse a encontrar un fallo, sino entender por qué existe, bajo qué condiciones puede aprovecharse y qué consecuencias tiene para el sistema afectado.
+
+**Sin miedo al sistema, sin fe en sus barreras; buscamos sus grietas, desatamos tormentas.**
+
+> Solo sistemas propios o entornos donde tengas autorización. Fuera de ellos, no hay juego.
 
 ---
 
-## 4krog-CTF
-
-**4krog-CTF** is a cybersecurity learning platform dedicated to practical security research, hands-on challenges, and technical knowledge sharing.
-
-The platform provides an environment for exploring cybersecurity concepts through practical exercises, realistic scenarios, and structured technical documentation.
-
-### What We Do
-
-- **CTF Challenges:** Practical cybersecurity challenges designed to develop problem-solving and technical analysis skills.
-- **Web Security:** Exploration of web application vulnerabilities, attack surfaces, and security mechanisms.
-- **Security Labs:** Controlled, Docker-based environments for hands-on experimentation and vulnerability analysis.
-- **Technical Writeups:** Detailed walkthroughs, vulnerability breakdowns, and reproducible technical findings.
-- **Security Research:** Practical exploration of offensive security techniques within authorized environments.
-- **Knowledge Sharing:** Clear technical explanations and visual resources that make complex security concepts easier to understand.
-
-### Our Approach
-
-At 4krog-CTF, cybersecurity is learned through practice, investigation, and documentation.
-
-The focus is on understanding how vulnerabilities work, analyzing security weaknesses, and translating technical findings into structured learning resources.
-
----
-
-**Learn through practice. Understand through research. Improve through experience.**
-
+[Web oficial](https://4krog.github.io/4krog-ctf/) · [Retos y laboratorios](https://github.com/4krog/4krog-ctf) · [ECC Analyzer](https://github.com/4krog/ecc-analyzer)
