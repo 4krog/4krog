@@ -15,6 +15,22 @@ El trabajo se orienta a comprender cómo funcionan los sistemas, identificar deb
 - **Security Tool Development:** diseño y desarrollo de utilidades para automatizar análisis y facilitar la investigación técnica.
 - **CTF & Security Labs:** creación de laboratorios aislados, escenarios realistas y ejercicios reproducibles.
 
+## Currículum
+
+### Formación académica
+
+- **Ingeniería Informática** — Universidad del País Vasco (UPV/EHU), Campus de Gipuzkoa, Donostia (1994–1999).
+
+### Certificaciones profesionales
+
+- **CompTIA Security+** — 2003.
+- **Offensive Security Certified Professional (OSCP)** — 2007.
+- **Certified Information Systems Security Professional (CISSP)** — 2009.
+
+### Trayectoria técnica del avatar 4KROG
+
+Perfil biográfico del personaje asociado a la identidad 4KROG, construido alrededor de la seguridad de aplicaciones, la investigación ofensiva y la criptografía aplicada.
+
 ## Proyectos
 
 ### ECC Analyzer
@@ -38,9 +54,7 @@ Web: [4KROG](https://4krog.github.io/4krog-ctf/)
 4. **Demostración:** documentar el impacto con evidencias técnicas proporcionadas.
 5. **Documentación:** publicar explicaciones claras, estructuradas y reproducibles.
 
-## Enfoque
-
-La prioridad no es limitarse a encontrar un fallo, sino entender por qué existe, bajo qué condiciones puede aprovecharse y qué consecuencias tiene para el sistema afectado.
+## Filosofía
 
 **Sin miedo al sistema, sin fe en sus barreras; buscamos sus grietas, desatamos tormentas.**
 
