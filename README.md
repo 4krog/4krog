@@ -27,10 +27,6 @@ El trabajo se orienta a comprender cómo funcionan los sistemas, identificar deb
 - **Offensive Security Certified Professional (OSCP)** — 2007.
 - **Certified Information Systems Security Professional (CISSP)** — 2009.
 
-### Trayectoria técnica del avatar 4KROG
-
-Perfil biográfico del personaje asociado a la identidad 4KROG, construido alrededor de la seguridad de aplicaciones, la investigación ofensiva y la criptografía aplicada.
-
 ## Proyectos
 
 ### ECC Analyzer
@@ -56,7 +52,7 @@ Web: [4KROG](https://4krog.github.io/4krog-ctf/)
 
 ## Filosofía
 
-**Sin miedo al sistema, sin fe en sus barreras; buscamos sus grietas, desatamos tormentas.**
+**HACK CRACK ATTACK**
 
 > Solo sistemas propios o entornos donde tengas autorización. Fuera de ellos, no hay juego.
 
