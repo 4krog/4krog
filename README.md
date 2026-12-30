@@ -54,8 +54,6 @@ Web: [4KROG](https://4krog.github.io/4krog-ctf/)
 
 **HACK CRACK ATTACK**
 
-> Solo sistemas propios o entornos donde tengas autorización. Fuera de ellos, no hay juego.
-
 ---
 
 [Web oficial](https://4krog.github.io/4krog-ctf/) · [Retos y laboratorios](https://github.com/4krog/4krog-ctf) · [ECC Analyzer](https://github.com/4krog/ecc-analyzer)
