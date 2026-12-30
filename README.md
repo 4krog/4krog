@@ -1,6 +1,6 @@
 # 4KROG | Cybersecurity Portfolio
 
-**Investigación técnica · Seguridad ofensiva · Criptografía · Desarrollo de herramientas**
+**Investigación técnica · Seguridad ofensiva . Desarrollo de herramientas**
 
 4KROG es una identidad técnica independiente centrada en el análisis de seguridad, la investigación práctica de vulnerabilidades y la construcción de laboratorios reproducibles.
 
@@ -14,18 +14,6 @@ El trabajo se orienta a comprender cómo funcionan los sistemas, identificar deb
 - **Cryptography & PKI:** certificados digitales, infraestructura de clave pública, TLS, criptografía de curva elíptica y validación de cadenas de confianza.
 - **Security Tool Development:** diseño y desarrollo de utilidades para automatizar análisis y facilitar la investigación técnica.
 - **CTF & Security Labs:** creación de laboratorios aislados, escenarios realistas y ejercicios reproducibles.
-
-## Currículum
-
-### Formación académica
-
-- **Ingeniería Informática** — Universidad del País Vasco (UPV/EHU), Campus de Gipuzkoa, Donostia (1994–1999).
-
-### Certificaciones profesionales
-
-- **CompTIA Security+** — 2003.
-- **Offensive Security Certified Professional (OSCP)** — 2007.
-- **Certified Information Systems Security Professional (CISSP)** — 2016.
 
 ## Proyectos
 
@@ -52,7 +40,7 @@ Web: [4KROG](https://4krog.github.io/4krog-ctf/)
 
 ## Filosofía
 
-**HACK CRACK ATTACK**
+**H4CK CRACK ATTACK**
 
 ---
 
